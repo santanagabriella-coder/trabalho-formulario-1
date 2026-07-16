@@ -1,0 +1,69 @@
+/*estilo do  formulário */
+form  {
+    background-color: antiquewhite; 
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0  0 10px;
+    max-width: 600px;
+    margin: auto;
+
+}
+
+
+/* estilo de rótulos e inputs*/
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+
+
+
+input,select {
+     width: 100px;
+     padding: 8px;
+     margin-bottom: 15px;
+     border: 1px solid;
+     border-radius: 5px;
+}
+
+
+
+
+/* estilo dos botões */
+input[type="submit"]
+input[type="reset"]
+input[type="button"] {
+    width: auto;
+    background-color: azure;
+    color: beige;
+    border: none;
+    padding:  10px 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-right: 10px;
+
+}
+   
+
+
+
+/* inputs especiais com largura automática */
+input[type="radius"]
+input[type="checkbox"] {
+     width: auto;
+     margin-right: 5px;
+}
+
+
+
+
+/*inputs especiais com largura automática */
+input[type="radius"]
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+
+}
+      
